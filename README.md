@@ -8,7 +8,7 @@ A Deep-SORT (Deep Learning + Simple Online and Realtime Tracking) implementation
 ![Detection Results](src/football-analyzer/media/images/inference_detections.jpg)
 
 ### Tracked Video Output
-Watch the full tracked video: ![footballmatch_tracked.mp4](src/football-analyzer/output/footballmatch_tracked.mp4)
+Watch the full tracked video: [footballmatch_tracked.mp4](https://drive.google.com/file/d/1wid4qehIrGABlp935ucBMG7Q8q2dxS7x/view?usp=sharing)
 
 The tracking system successfully identifies and tracks:
 - **Players**: Blue bounding boxes with persistent IDs
